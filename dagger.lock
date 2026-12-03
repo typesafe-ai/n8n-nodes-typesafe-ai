@@ -14,4 +14,5 @@
 ["","oci-sha",["ghcr.io/astral-sh/uv:python3.14-alpine"],"sha256:df6ea28f3caf5eb77ebae34d38e9b177b41a4e58ee963b1cbc5c8c1c92710238"]
 ["","oci-sha",["ghcr.io/zizmorcore/zizmor:1.25.2"],"sha256:14ea7f5cc7c67933394a35b5a38a277397818d232602635edb2010b313afb110"]
 ["","oci-sha",["ghcr.io/zizmorcore/zizmor:1.32.0"],"sha256:3014cc8f68f663935f69b3c3e0e41f5ce102b268d97db13db0f62208747f860d"]
+["","oci-sha",["ghcr.io/zizmorcore/zizmor:1.33.1"],"sha256:ecd3ffe6158de1322e05a044ed43749bee12b1dccb7e1a7859bc6ac4b2a1c516"]
 ["","vanity-url",["https://dagger.io/skill"],"https://github.com/dagger/skill"]

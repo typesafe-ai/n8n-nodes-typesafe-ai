@@ -1,5 +1,5 @@
 [modules.zizmor]
-source = "github.com/typesafe-ai/daggerverse/zizmor@f6d01ffeb6c321d98c66158fa4e83f238c3a9351"
+source = "github.com/typesafe-ai/daggerverse/zizmor@489f4f95e8f5aab88c13a03b248dc872ccbea18e"
 
 [modules.dagger-skill]
 source = "dagger.io/skill"
